@@ -1,0 +1,6 @@
+{
+  "name": "Rutagna Bridge — ሩጣንኛ ትርጉም",
+  "description": "Free offline Rutanigna (Berta) to Amharic and English translator with public photo-illustrated cultural phrase posts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
